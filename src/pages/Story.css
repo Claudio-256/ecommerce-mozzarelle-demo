@@ -1,0 +1,98 @@
+.story-page {
+  padding-bottom: 80px;
+}
+
+.story-hero {
+  position: relative;
+  height: 50vh;
+  min-height: 400px;
+  background-image: url('https://www.confcooperativemiliaromagna.it/Portals/0/EasyDNNnews/3102/img-COVER---INAUGURAZIONE-CASEIFICIO-GAVASSETO-10-AGOSTO-1924-(1)1.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.story-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.story-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.story-hero h1 {
+  font-size: 4rem;
+  color: var(--color-milk);
+  font-family: var(--font-serif);
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.story-text {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--color-text-light);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.story-text p:first-child {
+  font-size: 1.5rem;
+  color: var(--color-olive);
+  font-family: var(--font-serif);
+  line-height: 1.6;
+}
+
+.story-images {
+  position: relative;
+  height: 500px;
+}
+
+.story-img-main {
+  width: 80%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.story-img-sub {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 50%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: -10px -10px 30px rgba(0, 0, 0, 0.1);
+  border: 8px solid var(--color-cream);
+}
+
+@media (max-width: 900px) {
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .story-hero h1 {
+    font-size: 3rem;
+  }
+
+  .story-images {
+    height: 400px;
+  }
+}
